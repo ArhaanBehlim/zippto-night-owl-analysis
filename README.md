@@ -6,7 +6,7 @@ Zippto, a 10-minute grocery delivery app, launched midnight-to-4 AM delivery acr
 This project answers **12 business questions** to settle the debate between **Finance (burning cash)** and **Growth (building a habit)** using cleaned transactional, cost, and experiment data over 16 weeks (340,249 raw rows).
 
 ## Live Deliverables
-- **Live Dashboard:** [Add your Streamlit Community Cloud URL here]
+- **Live Dashboard:** [https://zippto-night-owl-analysis-fbdwtj8bpewngufyc42szj.streamlit.app]
 - **Executive Report & CFO Memo:** [`zippto_night_owl_report.pdf`](./zippto_night_owl_report.pdf)
 - **Analysis Workbook:** [`zippto_night_owl_analysis.xlsx`](./zippto_night_owl_analysis.xlsx)
 
